@@ -59,28 +59,28 @@ Crie sua conta gratuitamente (a sua conta não é atrelada ao foooly ID)
 
 ## 📈 Estatísticas
 
-### ➖ Padrão: Modo Eco desativado, Modo ultraleve desativado, Aceleração de hardware ligado
+#### ➖ Padrão: Modo Eco desativado, Modo ultraleve desativado, Aceleração de hardware ligado
 |Função | Consumo (MB) | Em 2° Plano (MB) | Processos (n°) | ■ | 
 |-------|-------|-------|-------|-------|
 | Aberto | 135,2 | 102,4 | 4 | 🟢 |
 | Assistindo | 175,6 | - | 5 | 🟢 |
 | Vídeo pausado | 145,9 | 143,0 | 5 | 🟢 |
 
-### 🔩 Modo Eco desativado, Modo ultraleve desativado, Aceleração de hardware desativado
+#### 🔩 Modo Eco desativado, Modo ultraleve desativado, Aceleração de hardware desativado
 |Função | Consumo (MB) | Em 2° Plano (MB) | Processos (n°) | ■ | 
 |-------|-------|-------|-------|-------|
 | Aberto | 152,4 | 122,0 | 4 | 🟢 |
 | Assistindo | 176,3 | 174,2 | 5 | 🔵 |
 | Vídeo pausado | 156,8 | 155,2 | 5 | 🟢 |
 
-### 🍃 Modo Eco ativado, Modo ultraleve desativado, aceleração de hardware ligado
+#### 🍃 Modo Eco ativado, Modo ultraleve desativado, aceleração de hardware ligado
 |Função | Consumo (MB) | Em 2° Plano (MB) | Processos (n°) | ■ | 
 |-------|-------|-------|-------|-------|
 | Aberto | 120,9 | 117,6 | 4 | 🔵 |
 | Assistindo | 163,1 | 174,4 | 5 | 🟢 |
 | Vídeo pausado | 154,8 | 152,1 | 5 | 🔵 |
 
-### ❇️ Modo Eco ativado, Modo ultraleve ativado, aceleração de hardware ligado
+#### ❇️ Modo Eco ativado, Modo ultraleve ativado, aceleração de hardware ligado
 |Função | Consumo (MB) | Em 2° Plano (MB) | Processos (n°) | ■ | 
 |-------|-------|-------|-------|-------|
 | Aberto | 101,9 | 100,6 | 4 | 🔵 |
@@ -96,7 +96,7 @@ Crie sua conta gratuitamente (a sua conta não é atrelada ao foooly ID)
     Placa-mãe: H310M M.2
 
 > [!WARNING]
-> *Os teste podem variar de computador para computador de acordo com suas especificações, sistema operacional e o total de aplicativos abertos. Não tome essa tabela como valores cravados e corretos sempre verifique a disponibilidade em seu ambiente de uso.*
+> *Os testeS podem variar de computador para computador de acordo com suas especificações, sistema operacional e o total de aplicativos abertos. Não tome essa tabela como valores cravados e corretos. Sempre verifique a disponibilidade em seu ambiente de uso.*
 
 ---
 
