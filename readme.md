@@ -26,42 +26,84 @@
   <img src="https://img.shields.io/badge/Node.js-v20-green?style=for-the-badge" alt="Node.js" />
 </p>
 
-# <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#e82153" viewBox="0 0 256 256"><path d="M230.33,141.06a24.34,24.34,0,0,0-18.61-4.77C230.5,117.33,240,98.48,240,80c0-26.47-21.29-48-47.46-48A47.58,47.58,0,0,0,156,48.75,47.58,47.58,0,0,0,119.46,32C93.29,32,72,53.53,72,80c0,11,3.24,21.69,10.06,33a31.87,31.87,0,0,0-14.75,8.4L44.69,144H16A16,16,0,0,0,0,160v40a16,16,0,0,0,16,16H120a7.93,7.93,0,0,0,1.94-.24l64-16a6.94,6.94,0,0,0,1.19-.4L226,182.82l.44-.2a24.6,24.6,0,0,0,3.93-41.56Zm-10.9,27.15-38,16.18L119,200H56V155.31l22.63-22.62A15.86,15.86,0,0,1,89.94,128H140a12,12,0,0,1,0,24H112a8,8,0,0,0,0,16h32a8.32,8.32,0,0,0,1.79-.2l67-15.41.31-.08a8.6,8.6,0,0,1,6.3,15.9Z"></path></svg> Doe
+# ❤️ Doe
 Considere doar para esse projeto de vários do ecossistema Foooly
 ### [Doar](https://foooly.com/doar)
 
-## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#21e881" viewBox="0 0 256 256"><path d="M165.78,224H208a16,16,0,0,0,16-16V170.35A8,8,0,0,0,212.94,163a23.37,23.37,0,0,1-8.94,1.77c-13.23,0-24-11.1-24-24.73s10.77-24.73,24-24.73a23.37,23.37,0,0,1,8.94,1.77A8,8,0,0,0,224,109.65V72a16,16,0,0,0-16-16H171.78a35.36,35.36,0,0,0,.22-4,36,36,0,0,0-72,0,35.36,35.36,0,0,0,.22,4H64A16,16,0,0,0,48,72v32.22a35.36,35.36,0,0,0-4-.22,36,36,0,0,0,0,72,35.36,35.36,0,0,0,4-.22V208a16,16,0,0,0,16,16h42.22"></path></svg> Quais addons são suportados?
+## 🧩 Quais addons são suportados?
 
 A maioria é compatível com a biblioteca de addons: [Stremio-Addons.net](https://stremio-addons.net/)
 
-## <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="#21c0e8" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,168a12,12,0,1,1,12-12A12,12,0,0,1,128,192Zm8-48.72V144a8,8,0,0,1-16,0v-8a8,8,0,0,1,8-8c13.23,0,24-9,24-20s-10.77-20-24-20-24,9-24,20v4a8,8,0,0,1-16,0v-4c0-19.85,17.94-36,40-36s40,16.15,40,36C168,125.38,154.24,139.93,136,143.28Z"></path></svg> Como usar?
+## 🔍 Como usar?
 
 Crie sua conta gratuitamente (a sua conta não é atrelada ao foooly ID)
 - Biblioteca, addons e continue assistindo são sincronizados na sua conta foooly Play.
 - Você pode sincronizar addons manualmente.
 
-### <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#bdfeff" viewBox="0 0 256 256"><path d="M200.77,53.89A103.27,103.27,0,0,0,128,24h-1.07A104,104,0,0,0,24,128c0,43,26.58,79.06,69.36,94.17A32,32,0,0,0,136,192a16,16,0,0,1,16-16h46.21a31.81,31.81,0,0,0,31.2-24.88,104.43,104.43,0,0,0,2.59-24A103.28,103.28,0,0,0,200.77,53.89ZM84,168a12,12,0,1,1,12-12A12,12,0,0,1,84,168Zm0-56a12,12,0,1,1,12-12A12,12,0,0,1,84,112Zm44-24a12,12,0,1,1,12-12A12,12,0,0,1,128,88Zm44,24a12,12,0,1,1,12-12A12,12,0,0,1,172,112Z"></path></svg> Customizações:
-- Ative o **<svg style="width: 15;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4C2 3.44772 2.44772 3 3 3ZM4 5V19H20V5H4ZM12 15H18V17H12V15ZM8.66685 12L5.83842 9.17157L7.25264 7.75736L11.4953 12L7.25264 16.2426L5.83842 14.8284L8.66685 12Z"></path></svg> Modo Desenvolvedor** para:
-    - <svg style="width: 15;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M4 2.9967H20C20.5523 2.9967 21 3.44442 21 3.9967V8.9967C21 9.54899 20.5523 9.9967 20 9.9967H4C3.44772 9.9967 3 9.54899 3 8.9967V3.9967C3 3.44442 3.44772 2.9967 4 2.9967ZM6 11.9967H12C12.5523 11.9967 13 12.4444 13 12.9967V15.9967H14V21.9967H10V15.9967H11V13.9967H5C4.44772 13.9967 4 13.549 4 12.9967V10.9967H6V11.9967ZM17.7322 13.7289L19.5 11.9612L21.2678 13.7289C22.2441 14.7052 22.2441 16.2882 21.2678 17.2645C20.2915 18.2408 18.7085 18.2408 17.7322 17.2645C16.7559 16.2882 16.7559 14.7052 17.7322 13.7289Z"></path></svg> Customizar o CSS;
-    - <svg style="width: 15;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3C4.34315 3 3 4.34315 3 6V18C3 19.6569 4.34315 21 6 21H18C19.6569 21 21 19.6569 21 18V6C21 4.34315 19.6569 3 18 3H6ZM13.3344 16.055C14.0531 16.6343 14.7717 16.9203 15.4904 16.913C15.9304 16.913 16.2677 16.8323 16.5024 16.671C16.7297 16.517 16.8434 16.297 16.8434 16.011C16.8434 15.7177 16.7297 15.4683 16.5024 15.263C16.2677 15.0577 15.8241 14.8523 15.1714 14.647C14.3867 14.4197 13.7817 14.1263 13.3564 13.767C12.9384 13.4077 12.7257 12.9053 12.7184 12.26C12.7184 11.6513 12.9824 11.1417 13.5104 10.731C14.0237 10.3203 14.6801 10.115 15.4794 10.115C16.5941 10.115 17.4887 10.3863 18.1634 10.929L17.3934 12.128C17.1221 11.9153 16.8104 11.7613 16.4584 11.666C16.1064 11.556 15.7911 11.501 15.5124 11.501C15.1311 11.501 14.8267 11.5707 14.5994 11.71C14.3721 11.8493 14.2584 12.0327 14.2584 12.26C14.2584 12.5093 14.3977 12.722 14.6764 12.898C14.9551 13.0667 15.4317 13.2537 16.1064 13.459C16.9204 13.701 17.4997 14.0237 17.8444 14.427C18.1891 14.8303 18.3614 15.3437 18.3614 15.967C18.3614 16.605 18.1157 17.155 17.6244 17.617C17.1404 18.0717 16.4364 18.31 15.5124 18.332C14.3024 18.332 13.2904 17.969 12.4764 17.243L13.3344 16.055ZM7.80405 16.693C8.03872 16.8397 8.32105 16.913 8.65105 16.913C8.99572 16.913 9.28172 16.814 9.50905 16.616C9.73639 16.4107 9.85005 16.055 9.85005 15.549V10.247H11.3351V15.835C11.3131 16.7003 11.0637 17.3237 10.5871 17.705C10.3157 17.9323 10.0187 18.0937 9.69605 18.189C9.37339 18.2843 9.06172 18.332 8.76105 18.332C8.21105 18.332 7.72339 18.2367 7.29805 18.046C6.84339 17.8407 6.46205 17.4777 6.15405 16.957L7.18805 16.11C7.37872 16.3667 7.58405 16.561 7.80405 16.693Z"></path></svg> Adicionar Scripts JavaScript (⚠️ Talvez seja necessário reinicialização. Cole scripts confiáveis, scripts desconfiaveis pode colocar sua conta em risco. Prossiga com cautela)
-    - <svg style="width: 15;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M21 3C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4C2 3.44772 2.44772 3 3 3H21ZM9 8C6.792 8 5 9.792 5 12C5 14.208 6.792 16 9 16C10.1 16 11.1 15.55 11.828 14.828L10.4144 13.4144C10.0525 13.7762 9.5525 14 9 14C7.895 14 7 13.105 7 12C7 10.895 7.895 10 9 10C9.55 10 10.0483 10.22 10.4153 10.5866L11.829 9.173C11.1049 8.44841 10.1045 8 9 8ZM16 8C13.792 8 12 9.792 12 12C12 14.208 13.792 16 16 16C17.104 16 18.104 15.552 18.828 14.828L17.4144 13.4144C17.0525 13.7762 16.5525 14 16 14C14.895 14 14 13.105 14 12C14 10.895 14.895 10 16 10C16.553 10 17.0534 10.2241 17.4153 10.5866L18.829 9.173C18.1049 8.44841 17.1045 8 16 8Z"></path></svg> Estilize as legendas
+### 🎨 Customizações:
+- Ative o **Modo Desenvolvedor** para:
+    - 🖌️ Customizar o CSS;
+    - ⚙️ Adicionar Scripts JavaScript (⚠️ Talvez seja necessário reinicialização. Cole scripts confiáveis, scripts desconfiaveis pode colocar sua conta em risco. Prossiga com cautela)
+    - 🔤 Estilize as legendas
 
-### <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="#e8d721" viewBox="0 0 256 256"><path d="M221.87,90.86a4,4,0,0,0-6.17-.62l-75.42,75.42A8,8,0,0,1,129,154.35l92.7-92.69a8,8,0,0,0-11.32-11.32L197,63.73A112.05,112.05,0,0,0,22.34,189.25,16.09,16.09,0,0,0,37.46,200H218.53a16,16,0,0,0,15.11-10.71,112.28,112.28,0,0,0-11.77-98.43ZM57.44,166.41a8,8,0,0,1-6.25,9.43,7.89,7.89,0,0,1-1.6.16,8,8,0,0,1-7.83-6.41A88.06,88.06,0,0,1,143.59,65.38a8,8,0,0,1-2.82,15.75,72.07,72.07,0,0,0-83.33,85.28Z"></path></svg> Desempenho
-- <svg style="width: 15;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="rgba(32,165,59,1)"><path d="M20.998 3V5C20.998 14.6274 15.6255 19 8.99805 19L5.24077 18.9999C5.0786 19.912 4.99805 20.907 4.99805 22H2.99805C2.99805 20.6373 3.11376 19.3997 3.34381 18.2682C3.1133 16.9741 2.99805 15.2176 2.99805 13C2.99805 7.47715 7.4752 3 12.998 3C14.998 3 16.998 4 20.998 3ZM12.998 5C8.57977 5 4.99805 8.58172 4.99805 13C4.99805 13.3624 5.00125 13.7111 5.00759 14.0459C6.26198 12.0684 8.09902 10.5048 10.5019 9.13176L11.4942 10.8682C8.6393 12.4996 6.74554 14.3535 5.77329 16.9998L8.99805 17C15.0132 17 18.8692 13.0269 18.9949 5.38766C17.6229 5.52113 16.3481 5.436 14.7754 5.20009C13.6243 5.02742 13.3988 5 12.998 5Z"></path></svg> **Modo Eco**
+### 💪 Desempenho
+- 🍃 **Modo Eco**
     - Quando o Modo Eco está ativado, as animações, efeitos visuais e certas funções são desabilitadas.
-- <svg style="width: 15;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3H21C21.5523 3 22 3.44772 22 4V20C22 20.5523 21.5523 21 21 21H3C2.44772 21 2 20.5523 2 20V4C2 3.44772 2.44772 3 3 3ZM20 10H4V19H20V10ZM5 6V8H7V6H5ZM9 6V8H11V6H9Z"></path></svg> **Bandeja Ultraleve**
+- 🪧 **Bandeja Ultraleve**
     - Quando a Bandeja Ultraleve está ativa, quando minimizar o Foooly Play, o electron destroi a janela quando não utilizada, isso fará com que o app não rode em segundo plano consumindo recursos do seu sistema.
-- <svg style="width: 15;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M6 18H18V6H6V18ZM14 20H10V22H8V20H5C4.44772 20 4 19.5523 4 19V16H2V14H4V10H2V8H4V5C4 4.44772 4.44772 4 5 4H8V2H10V4H14V2H16V4H19C19.5523 4 20 4.44772 20 5V8H22V10H20V14H22V16H20V19C20 19.5523 19.5523 20 19 20H16V22H14V20ZM8 8H16V16H8V8Z"></path></svg> **Aceleração de Hardware**
+- 🔩 **Aceleração de Hardware**
     - (Opcional - Ativo por padrão): Em computadores mais limitados, o recomendado é desativar essa opção para uma melhor experiência.
 
-### <svg style="width: 18;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="rgba(85,98,246,1)"><path d="M19.3034 5.33716C17.9344 4.71103 16.4805 4.2547 14.9629 4C14.7719 4.32899 14.5596 4.77471 14.411 5.12492C12.7969 4.89144 11.1944 4.89144 9.60255 5.12492C9.45397 4.77471 9.2311 4.32899 9.05068 4C7.52251 4.2547 6.06861 4.71103 4.70915 5.33716C1.96053 9.39111 1.21766 13.3495 1.5891 17.2549C3.41443 18.5815 5.17612 19.388 6.90701 19.9187C7.33151 19.3456 7.71356 18.73 8.04255 18.0827C7.41641 17.8492 6.82211 17.5627 6.24904 17.2231C6.39762 17.117 6.5462 17.0003 6.68416 16.8835C10.1438 18.4648 13.8911 18.4648 17.3082 16.8835C17.4568 17.0003 17.5948 17.117 17.7434 17.2231C17.1703 17.5627 16.576 17.8492 15.9499 18.0827C16.2789 18.73 16.6609 19.3456 17.0854 19.9187C18.8152 19.388 20.5875 18.5815 22.4033 17.2549C22.8596 12.7341 21.6806 8.80747 19.3034 5.33716ZM8.5201 14.8459C7.48007 14.8459 6.63107 13.9014 6.63107 12.7447C6.63107 11.5879 7.45884 10.6434 8.5201 10.6434C9.57071 10.6434 10.4303 11.5879 10.4091 12.7447C10.4091 13.9014 9.57071 14.8459 8.5201 14.8459ZM15.4936 14.8459C14.4535 14.8459 13.6034 13.9014 13.6034 12.7447C13.6034 11.5879 14.4323 10.6434 15.4936 10.6434C16.5442 10.6434 17.4038 11.5879 17.3825 12.7447C17.3825 13.9014 16.5548 14.8459 15.4936 14.8459Z"></path></svg> Discord Rich Presence
+### 🎲 Discord Rich Presence
 - Ativado por padrão (Opcional, desative quando quiser)
+
+## 📈 Estatísticas
+
+### ➖ Padrão: Modo Eco desativado, Modo ultraleve desativado, Aceleração de hardware ligado
+|Função | Consumo (MB) | Em 2° Plano (MB) | Processos (n°) | ■ | 
+|-------|-------|-------|-------|-------|
+| Aberto | 135,2 | 102,4 | 4 | 🟢 |
+| Assistindo | 175,6 | - | 5 | 🟢 |
+| Vídeo pausado | 145,9 | 143,0 | 5 | 🟢 |
+
+### 🔩 Modo Eco desativado, Modo ultraleve desativado, Aceleração de hardware desativado
+|Função | Consumo (MB) | Em 2° Plano (MB) | Processos (n°) | ■ | 
+|-------|-------|-------|-------|-------|
+| Aberto | 152,4 | 122,0 | 4 | 🟢 |
+| Assistindo | 176,3 | 174,2 | 5 | 🔵 |
+| Vídeo pausado | 156,8 | 155,2 | 5 | 🟢 |
+
+### 🍃 Modo Eco ativado, Modo ultraleve desativado, aceleração de hardware ligado
+|Função | Consumo (MB) | Em 2° Plano (MB) | Processos (n°) | ■ | 
+|-------|-------|-------|-------|-------|
+| Aberto | 120,9 | 117,6 | 4 | 🔵 |
+| Assistindo | 163,1 | 174,4 | 5 | 🟢 |
+| Vídeo pausado | 154,8 | 152,1 | 5 | 🔵 |
+
+### ❇️ Modo Eco ativado, Modo ultraleve ativado, aceleração de hardware ligado
+|Função | Consumo (MB) | Em 2° Plano (MB) | Processos (n°) | ■ | 
+|-------|-------|-------|-------|-------|
+| Aberto | 101,9 | 100,6 | 4 | 🔵 |
+| Assistindo | 140,5 | 128,9 | 5 | 🔵 |
+| Vídeo pausado | 124,8 | 112,3 | 5 | 🔵 |
+
+### ℹ️ Sobre o teste
+    Windows 11 Home (Versão: 26H2 - OS: 26300.10253)
+    Aplicativos abertos: 7 (Whatsapp, Discord, Brave, Spotify, Powertoys, VS Code)
+    Data do teste: 27/12/2026, 2:00 AM - Domingo
+    RAM instalada: 12 GB
+    Placa de vídeo: GTX 1060 3 GB
+    Placa-mãe: H310M M.2
+
+> [!WARNING]
+> *Os teste podem variar de computador para computador de acordo com suas especificações, sistema operacional e o total de aplicativos abertos. Não tome essa tabela como valores cravados e corretos sempre verifique a disponibilidade em seu ambiente de uso.*
 
 ---
 
-### **Criado por**
+### ℹ️ **Criado por**
 
 **Spruceewood**  
+
 [Seguir no Instagram](https://instagram.com/spruceewood)<br>
 [Foooly Play Web](https://play.foooly.com)<br>
 [Doe e suporte o projeto](https://foooly.com/doar)
