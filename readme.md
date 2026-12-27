@@ -96,7 +96,7 @@ Crie sua conta gratuitamente (a sua conta não é atrelada ao foooly ID)
     Placa-mãe: H310M M.2
 
 > [!WARNING]
-> *Os testeS podem variar de computador para computador de acordo com suas especificações, sistema operacional e o total de aplicativos abertos. Não tome essa tabela como valores cravados e corretos. Sempre verifique a disponibilidade em seu ambiente de uso.*
+> *Os testes podem variar de computador para computador de acordo com suas especificações, sistema operacional e o total de aplicativos abertos. Não tome essa tabela como valores cravados e corretos. Sempre verifique a disponibilidade em seu ambiente de uso.*
 
 ---
 
@@ -107,6 +107,10 @@ Crie sua conta gratuitamente (a sua conta não é atrelada ao foooly ID)
 [Seguir no Instagram](https://instagram.com/spruceewood)<br>
 [Foooly Play Web](https://play.foooly.com)<br>
 [Doe e suporte o projeto](https://foooly.com/doar)
+
+## 📝 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](license) para mais detalhes.
 
 ---
 
