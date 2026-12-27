@@ -1,0 +1,46 @@
+{
+  "name": "fooolyplay",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dist": "electron-builder"
+  },
+  "keywords": [],
+  "author": "Spruceewood",
+  "license": "ISC",
+  "description": "Assista hoje, assista amanhã, assista quando e onde quiser.",
+  "build": {
+    "appId": "com.foooly.fooolyplay",
+    "productName": "foooly Play",
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "runAfterFinish": true,
+      "deleteAppDataOnUninstall": true,
+      "license": "build/license.txt",
+      "installerIcon": "build/install.ico",
+      "uninstallerIcon": "build/uninstall.ico",
+      "installerSidebar": "build/sidebar.bmp",
+      "uninstallerSidebar": "build/sidebar.bmp"
+    }
+  },
+  "dependencies": {
+    "@xhayper/discord-rpc": "^1.3.4",
+    "electron-store": "^10.1.0",
+    "path": "^0.12.7"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.0.12"
+  }
+}

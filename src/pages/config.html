@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/account.css">
+    <link rel="icon" href="../../assets/icon.png" />
+    <!-- TÍTULO -->
+    <title>Configurações</title>
+</head>
+
+<body>
+
+    <nav class="flex-div">
+        <div class="nav-left flex-div">
+            <h2 style="margin: 15px;"><i class="ri-settings-2-fill"></i> Configurações</h2>
+        </div>
+        <div class="nav-middle flex-div">
+            <!---->
+        </div>
+        <div class="nav-right flex-div">
+            <!---->
+        </div>
+    </nav>
+
+    <!-- Main Body -->
+    <center>
+        <div class="container">
+            <!-- Sobre -->
+            <section class="settings-section">
+                <div class="settings-bloco-ui">
+                    <ul class="settings-list">
+                        <li class="settings-item">
+                            <span>
+                                <i class="ri-computer-fill"></i> Segundo plano
+                            </span>
+                            <label class="switch">
+                                <input type="checkbox" id="hide-to-tray">
+                                <span class="slider round"></span>
+                            </label>
+                        </li>
+                        <li class="settings-item-b">
+                            <span><i class="ri-upload-cloud-2-fill"></i> Iniciar com o sistema</span>
+                            <label class="switch">
+                              <input type="checkbox" id="auto-launch">
+                              <span class="slider round"></span>
+                            </label>
+                        </li>
+                        <li id="id="btn-clear-cache" style="cursor: pointer;" class="settings-item-c">
+                            <span><i class="ri-delete-bin-fill"></i> Limpar Cache</span>
+                        </li>
+                        <div style="margin-top: 8px; font-size: 14px; color: #ccc;">
+                            Espaço ocupado pelo cache: <strong id="cache-size-label" style="color: #fff;">Calculando...</strong>
+                        </div>
+                        <p>
+                            <span id="cache-status" style="margin-left: 10px; font-size: 13px; color: #aaa;"></span>
+                        </p>
+                    </ul>
+                </div>
+            </section>
+
+            <p><br></p>
+        </div>
+    </center>
+
+    <!-- SCRIPTS -->
+    <script>
+        const chk = document.getElementById('hide-to-tray');
+        chk.checked = JSON.parse(localStorage.getItem('hideToTray')||'false');
+        chk.addEventListener('change', () => {
+            localStorage.setItem('hideToTray', chk.checked);
+            window.electronAPI.setHideToTray(chk.checked);
+        });
+    </script>
+    <script>
+        const autoLaunch = document.getElementById('auto-launch');
+        autoLaunch.checked = JSON.parse(localStorage.getItem('autoLaunch') || 'false');
+        autoLaunch.addEventListener('change', () => {
+          localStorage.setItem('autoLaunch', autoLaunch.checked);
+          window.electronAPI.setAutoLaunch(autoLaunch.checked);
+        });
+    </script>
+    <script>
+        const btnClearCache = document.getElementById('btn-clear-cache');
+        const cacheStatus = document.getElementById('cache-status');
+        const cacheSizeLabel = document.getElementById('cache-size-label');
+
+        async function updateCacheSizeDisplay() {
+            const res = await window.electronAPI.getCacheSize();
+            if (res && res.success) {
+            cacheSizeLabel.innerText = `${res.sizeMB} MB`;
+            } else {
+            cacheSizeLabel.innerText = '0.00 MB';
+            }
+        }
+
+        updateCacheSizeDisplay();
+
+        btnClearCache.addEventListener('click', async () => {
+            btnClearCache.disabled = true;
+            btnClearCache.innerText = 'Limpando...';
+            cacheStatus.innerText = '';
+
+            const result = await window.electronAPI.clearAppCache();
+
+            if (result && result.success) {
+            btnClearCache.innerText = 'Cache Limpo';
+            cacheStatus.innerText = 'O player foi recarregado.';
+            await updateCacheSizeDisplay();
+            } else {
+            btnClearCache.innerText = 'Erro ao limpar';
+            }
+
+            setTimeout(() => {
+            btnClearCache.disabled = false;
+            btnClearCache.innerText = 'Limpar Cache do App';
+            }, 3000);
+        });
+        </script>
+
+    <style>
+        a {
+            cursor: pointer;
+        }
+    </style>
+
+    <div style="display: none;">
+        <span id="userGood"></span>
+    </div>
+</body>
+
+</html>

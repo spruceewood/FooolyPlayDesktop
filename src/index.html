@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>foooly Play</title>
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/thin/style.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/duotone/style.css" />
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/light/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/app.css">
+    <!-- Streaming -->
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+</head>
+<body>
+    <header class="titlebar" id="titlebar">
+        <div class="titlebar-drag">
+            <div class="titlebar-nav-btns">
+                <button class="tb-btn" id="btn-back" data-tooltip="Voltar" data-position="right"><i class="ri-arrow-left-s-line"></i></button>
+                <button class="tb-btn" id="btn-forward" data-tooltip="Avançar" data-position="right"><i class="ri-arrow-right-s-line"></i></button>
+            </div>
+            <span class="titlebar-brand">foooly<strong>Play</strong></span>
+        </div>
+
+        <div class="titlebar-right">
+            <div class="inbox-wrapper hidden" id="shell-inbox">
+                <button class="tb-icon-btn" id="inbox-toggle-btn" data-tooltip="Inbox" data-position="left">
+                    <i class="ri-inbox-fill"></i>
+                    <span class="badge" id="inbox-badge">0</span>
+                </button>
+                <div class="inbox-popup" id="inbox-popup">
+                    <div class="inbox-header">
+                        <h3><i class="ri-inbox-fill"></i> Inbox</h3>
+                        <div class="inbox-actions">
+                            <button id="inbox-read-all" data-tooltip="Marcar todas como lidas" data-position="left"><i class="ph-bold ph-checks"></i></button>
+                            <button id="inbox-clear-all" data-tooltip="Limpar notificações" data-position="left"><i class="ph-bold ph-trash"></i></button>
+                        </div>
+                    </div>
+                    <div class="inbox-tabs">
+                        <button class="inbox-tab active" data-tab="all">Todas</button>
+                        <button class="inbox-tab" data-tab="comment">Comentários</button>
+                        <button class="inbox-tab" data-tab="review">Avaliações</button>
+                        <button class="inbox-tab" data-tab="profile">Perfis</button>
+                    </div>
+                    <div class="inbox-content" id="inbox-list">
+                        <p class="muted-center">Carregando...</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="window-controls">
+                <button class="win-btn" id="win-min"><i class="ri-subtract-line"></i></button>
+                <button class="win-btn" id="win-max"><i class="ri-checkbox-blank-line"></i></button>
+                <button class="win-btn win-close" id="win-close"><i class="ri-close-line"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <div id="spa-loader"></div>
+
+    <div class="app-shell" id="app-shell">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-top">
+                <div class="sidebar-logo" onclick="Router.navigate('/')">
+                    <img src="../assets/fooolyPlay_ticn.png" alt="Foooly Play" onerror="this.style.display='none'">
+                </div>
+
+                <nav class="sidebar-nav">
+                    <button class="side-item" data-route="/" onclick="Router.navigate('/')">
+                        <i class="ph-fill ph-house-simple"></i>
+                    </button>
+                    <button class="side-item" data-route="/search" onclick="Router.navigate('/search')">
+                        <i class="ph-bold ph-magnifying-glass"></i>
+                    </button>
+                    <button class="side-item" data-route="/library" onclick="Router.navigate('/library')">
+                        <i class="ph-fill ph-heart"></i>
+                    </button>
+                </nav>
+            </div>
+
+            <div class="sidebar-bottom">
+                <button class="side-item" data-route="/settings" onclick="Router.navigate('/settings')">
+                    <i class="ph-fill ph-gear"></i>
+                </button>
+                <button class="side-avatar-btn hidden" id="sidebar-profile-btn" title="Meu Perfil">
+                    <img id="sidebar-avatar" src="" alt="Avatar">
+                </button>
+            </div>
+        </aside>
+
+        <main class="app-main" id="app-view"></main>
+    </div>
+
+    <div id="toast-container"></div>
+
+    <div class="app-modal-overlay hidden" id="app-modal">
+        <div class="app-modal-box">
+            <h3 id="app-modal-title">Confirmação</h3>
+            <p id="app-modal-desc"></p>
+            <input type="text" id="app-modal-input" class="app-modal-input hidden" autocomplete="off">
+            <div class="app-modal-actions">
+                <button class="btn-ghost" id="app-modal-cancel">Cancelar</button>
+                <button class="btn-accent" id="app-modal-confirm">Confirmar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./js/api.js"></script>
+    <script src="./js/dev-manager.js"></script>
+    <script src="./js/router.js"></script>
+    <script src="./js/views/auth.js"></script>
+    <script src="./js/views/home.js"></script>
+    <script src="./js/views/settings.js"></script>
+    <script src="./js/views/details.js"></script>
+    <script src="./js/views/channel.js"></script>
+    <script src="./js/views/watch.js"></script>
+    <script src="./js/views/player.js"></script>
+    <script src="./js/views/live.js"></script>
+    <script src="./js/views/search.js"></script>
+    <script src="./js/views/library.js"></script>
+    <script src="./js/views/profile.js"></script>
+    <script src="./js/views/all.js"></script>
+    <script src="./js/views/subtitles.js"></script>
+    <script src="./js/tooltip.js"></script>
+    <script src="./js/views/advanced.js"></script>
+    <script>
+        window.addEventListener('DOMContentLoaded', () => Router.init());
+    </script>
+</body>
+</html>
