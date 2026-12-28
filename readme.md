@@ -20,10 +20,10 @@
 
 <p align="center">
   <a href="https://github.com/spruceewood/FooolyPlayDesktop/releases">
-    <img src="https://img.shields.io/github/v/release/spruceewood/FooolyPlayDasktop?label=%C3%BAltima%20vers%C3%A3o&color=orange&style=for-the-badge" alt="Release" />
+    <img src="https://img.shields.io/github/v/release/spruceewood/FooolyPlayDesktop?label=%C3%BAltima%20vers%C3%A3o&color=orange&style=for-the-badge" alt="Release" />
   </a>
-  <img src="https://img.shields.io/badge/Electron-v30-blue?style=for-the-badge" alt="Electron" />
-  <img src="https://img.shields.io/badge/Node.js-v20-green?style=for-the-badge" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Electron-v45-blue?style=for-the-badge" alt="Electron" />
+  <img src="https://img.shields.io/badge/Node.js-v24-green?style=for-the-badge" alt="Node.js" />
 </p>
 
 > [!NOTE]
