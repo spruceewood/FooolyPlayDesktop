@@ -26,6 +26,9 @@
   <img src="https://img.shields.io/badge/Node.js-v20-green?style=for-the-badge" alt="Node.js" />
 </p>
 
+> [!NOTE]
+> Foooly Play não hospeda nada, todo o "conteúdo" é obtido através de addons externos da comunidade. Todos os addons podem ser obtidos facilmente na internet. Não nos responsabilizamos o comportamento do usuário de como vai e/ou disponilizar o conteúdo por meio desse aplicativo ou repositório. [Termos se aplicam](https://support.foooly.com/56248118603/66094414417).
+
 # ❤️ Doe
 Considere doar para esse projeto de vários do ecossistema Foooly
 ### [Doar](https://foooly.com/doar)
