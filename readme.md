@@ -19,7 +19,7 @@
 
 # ❤️ Doe
 Considere doar para esse projeto de vários do ecossistema Foooly
-<iframe src="https://github.com/sponsors/spruceewood/button" title="Sponsor spruceewood" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe>
+### [Doar](https://foooly.com/doar)
 
 ## 🧩 Quais addons são suportados?
 
