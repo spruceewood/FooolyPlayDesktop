@@ -1,15 +1,3 @@
-<!-- 
-    Esquema de tamanhos de ícone:
-
-    Phosphor Icons:
-    - Título (#): 24px
-    - Título (##): 24px
-    - Título (###): 16px
-
-    Remix Icons:
-    - Parágrafo: style="width: 15;"  hhj
--->
-
 <p align="center">
   <img src="./assets/foooly_play.png" width="200" alt="Filekit Logo" />
 </p>
@@ -31,7 +19,7 @@
 
 # ❤️ Doe
 Considere doar para esse projeto de vários do ecossistema Foooly
-### [Doar](https://foooly.com/doar)
+<iframe src="https://github.com/sponsors/spruceewood/button" title="Sponsor spruceewood" height="32" width="114" style="border: 0; border-radius: 6px;"></iframe>
 
 ## 🧩 Quais addons são suportados?
 
